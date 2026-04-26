@@ -1,0 +1,6 @@
+@ResourceService_HostAddress = http://localhost:5044
+
+GET {{ResourceService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

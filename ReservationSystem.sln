@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37203.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthService", "AuthService\AuthService.csproj", "{15E12C65-98DF-45F9-8C13-02A0C076218F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReservationService", "ReservationService\ReservationService.csproj", "{0026B60E-9842-47ED-8A27-52E33DDC3666}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiGateway", "ApiGateway\ApiGateway.csproj", "{6722DD3F-15D7-404B-8439-1C32CF8EAD58}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UserService", "UserService\UserService.csproj", "{71403456-8D50-42FF-A877-2DE65554854F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceService", "ResourceService\ResourceService.csproj", "{04CB3E23-2065-4CB5-BC8A-6D856D44BF91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotificationService", "NotificationService\NotificationService.csproj", "{08ECBF3A-7456-4473-AD2E-A74E8F5EC509}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentService", "PaymentService\PaymentService.csproj", "{AD975FCB-857D-45E6-8BA3-1544E5D8B95E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{15E12C65-98DF-45F9-8C13-02A0C076218F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15E12C65-98DF-45F9-8C13-02A0C076218F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15E12C65-98DF-45F9-8C13-02A0C076218F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15E12C65-98DF-45F9-8C13-02A0C076218F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0026B60E-9842-47ED-8A27-52E33DDC3666}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0026B60E-9842-47ED-8A27-52E33DDC3666}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0026B60E-9842-47ED-8A27-52E33DDC3666}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0026B60E-9842-47ED-8A27-52E33DDC3666}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6722DD3F-15D7-404B-8439-1C32CF8EAD58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6722DD3F-15D7-404B-8439-1C32CF8EAD58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6722DD3F-15D7-404B-8439-1C32CF8EAD58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6722DD3F-15D7-404B-8439-1C32CF8EAD58}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71403456-8D50-42FF-A877-2DE65554854F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71403456-8D50-42FF-A877-2DE65554854F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71403456-8D50-42FF-A877-2DE65554854F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71403456-8D50-42FF-A877-2DE65554854F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04CB3E23-2065-4CB5-BC8A-6D856D44BF91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04CB3E23-2065-4CB5-BC8A-6D856D44BF91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04CB3E23-2065-4CB5-BC8A-6D856D44BF91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04CB3E23-2065-4CB5-BC8A-6D856D44BF91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{08ECBF3A-7456-4473-AD2E-A74E8F5EC509}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08ECBF3A-7456-4473-AD2E-A74E8F5EC509}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08ECBF3A-7456-4473-AD2E-A74E8F5EC509}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08ECBF3A-7456-4473-AD2E-A74E8F5EC509}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD975FCB-857D-45E6-8BA3-1544E5D8B95E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD975FCB-857D-45E6-8BA3-1544E5D8B95E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD975FCB-857D-45E6-8BA3-1544E5D8B95E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD975FCB-857D-45E6-8BA3-1544E5D8B95E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {901CEE48-5C7E-47D7-8D21-E0246A7F95E2}
+	EndGlobalSection
+EndGlobal

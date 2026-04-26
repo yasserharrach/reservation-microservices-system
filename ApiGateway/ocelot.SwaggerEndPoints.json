@@ -1,0 +1,64 @@
+{
+  "SwaggerEndPoints": [
+    {
+      "Key": "users",
+      "Config": [
+        {
+          "Name": "UserService",
+          "Version": "v1",
+          "Url": "https://localhost:7274/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "resources",
+      "Config": [
+        {
+          "Name": "ResourceService",
+          "Version": "v1",
+          "Url": "https://localhost:7182/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "reservation",
+      "Config": [
+        {
+          "Name": "ReservationService",
+          "Version": "v1",
+          "Url": "https://localhost:7164/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "payment",
+      "Config": [
+        {
+          "Name": "PaymentService",
+          "Version": "v1",
+          "Url": "https://localhost:7253/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "notification",
+      "Config": [
+        {
+          "Name": "NotificationService",
+          "Version": "v1",
+          "Url": "https://localhost:7298/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "auth",
+      "Config": [
+        {
+          "Name": "AuthService",
+          "Version": "v1",
+          "Url": "https://localhost:7125/swagger/v1/swagger.json"
+        }
+      ]
+    }
+  ]
+}
